@@ -18,9 +18,9 @@ O objetivo principal do MyBank App é oferecer uma plataforma segura, eficiente 
 
     Garantir a segurança e a privacidade dos dados dos utilizadores.
 
-### Requisitos Funcionais
+Requisitos Funcionais
 
-## Visualização de Contas
+Visualização de Contas
 
     Os utilizadores devem poder ver um resumo das suas contas bancárias, incluindo saldo atual e movimentações recentes.
     Deve ser possível acesser a informações detalhadas de cada conta, como histórico de transações.
