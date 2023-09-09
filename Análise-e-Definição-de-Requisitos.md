@@ -75,7 +75,7 @@ class Fatura:
         conta (list<Conta>): lista de contas associada a fatura.
  
     Métodos:
-        Nenhum método definido.
+        PagarFatura(): Paga a fatura como um todo se tiver algum item que ainda não foi pago.
     """
 
 class Conta:
@@ -87,4 +87,7 @@ class Conta:
         descricao_compra (string): Descrição da compra associada à conta.
         pago (bool): Indica se a conta foi paga.
         
+Métodos:
+        PagarConta(): Paga a conta se estiver em aberto.
+    """
     
