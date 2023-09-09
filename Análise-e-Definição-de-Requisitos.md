@@ -1,32 +1,32 @@
-Requisitos Funcionais
+### Requisitos Funcionais
 
-Cadastro de Usuários
+## Cadastro de Usuários
 
     Os usuários devem poder criar contas no aplicativo.
     Os usuários devem poder logar e deslogar do aplicativo.
 
-Interação entre usuários
+## Interação entre usuários
     
     Os usuários devem poder fazer transações bancárias entre sí de forma automática.
 
-Previsão de juros na poupança
+## Previsão de juros na poupança
     
     Os usuários devem poder ter uma previsão de quantos vão ter no próximo mês de juro composto na seção de poupança.
 
-Pagamento de contas
+## Pagamento de contas
 
     Os usuários devem poder pagar contas utilizando o aplicativo.
 
 
-Requisitos de Segurança
+## Requisitos de Segurança
    
     Deverá haver autenticação para qualquer manipulação monetária que o usuário tentar fazer.
     Os dados do usuário deverão ser escondidos através de criptografias.
 
 
-Modelo de Diagrama de Classes para Sistema MyBank App
+### Modelo de Diagrama de Classes para Sistema MyBank App
 
-class Cliente:
+## class Cliente:
     """
     Classe que representa um cliente.
 
@@ -43,7 +43,7 @@ class Cliente:
         Transferir(float dinheiro, string chavePix): permite fazer uma transferência para outro cliente.
     """
 
-class Poupanca:
+## class Poupanca:
     """
     Classe que representa a poupança de um cliente.
 
@@ -55,7 +55,7 @@ class Poupanca:
         RemoverValor(float valor): Permite que o usuário saque parte do dinheiro da poupança e transfira pra conta-corrente.
     """
 
-class Cartao:
+## class Cartao:
     """
     Classe que representa o cartão de crédito de um cliente.
 
@@ -67,7 +67,7 @@ class Cartao:
         PagarFatura(): Permite que o usuário pague a fatura que está em aberto.
     """
 
-class Fatura:
+## class Fatura:
     """
     Classe que representa uma fatura do cartão de crédito.
 
@@ -80,7 +80,7 @@ class Fatura:
         PagarFatura(): Paga a fatura como um todo se tiver algum item que ainda não foi pago.
     """
 
-class Conta:
+## class Conta:
     """
     Classe que representa uma conta da fatura do cartão de crédito.
 
