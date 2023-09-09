@@ -1,4 +1,4 @@
-### Requisitos Funcionais
+# Requisitos Funcionais
 
 ## Cadastro de Usuários
 
@@ -24,7 +24,7 @@
     Os dados do usuário deverão ser escondidos através de criptografias.
 
 
-### Modelo de Diagrama de Classes para Sistema MyBank App
+# Modelo de Diagrama de Classes para Sistema MyBank App
 
 ## class Cliente:
     """
