@@ -31,6 +31,8 @@ class Cliente:
     Classe que representa um cliente.
 
     Propriedades:
+        Id (GUID): Id associado ao cliente.
+        Chave PIX (string): Chave para transferência entre contas.
         Nome (string): Nome do cliente.
         Email (string): Endereço de e-mail associado à conta.
         Dinheiro (float): Dinheiro geral do usuário.
@@ -38,7 +40,7 @@ class Cliente:
         Cartão (Cartao): Cartão do usuário.
 
     Métodos:
-        Nenhum método definido.
+        Transferir(float dinheiro, string chavePix): permite fazer uma transferência para outro cliente.
     """
 
 class Poupanca:
@@ -87,7 +89,7 @@ class Conta:
         descricao_compra (string): Descrição da compra associada à conta.
         pago (bool): Indica se a conta foi paga.
         
-Métodos:
+    Métodos:
         PagarConta(): Paga a conta se estiver em aberto.
     """
     
